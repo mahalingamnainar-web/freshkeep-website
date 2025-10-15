@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshKeep Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1>🥕 FreshKeep</h1>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="logout" onclick="logoutUser()">Logout</button>
+    </nav>
+  </header>
+
+  <!-- Dashboard Section -->
+  <section id="dashboard" class="dashboard-section">
+    <h2>📊 Storage Monitoring Dashboard</h2>
+    <div class="dashboard">
+      <div class="card">
+        <h3>💧 Humidity Level</h3>
+        <p id="humidity">--%</p>
+      </div>
+
+      <div class="card">
+        <h3>🧊 Temperature Level</h3>
+        <p id="temperature">--°C</p>
+      </div>
+
+      <div class="card">
+        <h3>📦 Space Consumed</h3>
+        <p id="space">--%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <h2>🌿 About FreshKeep</h2>
+    <p>
+      FreshKeep is a smart vegetable preservation company that helps farmers and retailers 
+      maintain the freshness of their produce using IoT-based monitoring. Our system tracks 
+      real-time temperature, humidity, and storage space to ensure vegetables remain 
+      fresh and nutritious longer.
+    </p>
+    <div class="about-features">
+      <div class="feature">
+        <h3>🌡️ Smart Sensors</h3>
+        <p>Real-time tracking of storage conditions.</p>
+      </div>
+      <div class="feature">
+        <h3>⚙️ Automation</h3>
+        <p>Automatic control of mist and cooling systems.</p>
+      </div>
+      <div class="feature">
+        <h3>🌍 Sustainability</h3>
+        <p>Reducing food waste through intelligent monitoring.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2>📞 Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>📍 Address: Green Valley Industrial Estate, Chennai, India</p>
+    <p>📧 Email: info@freshkeep.com | ☎️ +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>© 2025 FreshKeep | Smart Vegetable Preservation</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
